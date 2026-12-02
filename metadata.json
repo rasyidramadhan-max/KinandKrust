@@ -1,0 +1,6 @@
+{
+  "name": "BakeFlow Artisan Bakery",
+  "description": "ERP Bakery, Pre-Order (PO), Produksi BOM, POS & Integrasi Google Apps Script",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
